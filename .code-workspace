@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "hello-world"
+		},
+        {
+            "name": "home",
+            "path": "/home/user"
+        }
+	]
+}
